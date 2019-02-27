@@ -4,8 +4,8 @@ Firstly, add base Moxy module and compiler module in dependencies:
 ```groovy
 dependencies {
   ...
-  compile 'com.arello-mobile:moxy:1.4.5'
-  annotationProcessor 'com.arello-mobile:moxy-compiler:1.4.5'
+  compile 'com.arello-mobile:moxy:latest'
+  annotationProcessor 'com.arello-mobile:moxy-compiler:latest'
 }
 ```
 
